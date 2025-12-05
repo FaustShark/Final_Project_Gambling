@@ -1,0 +1,17 @@
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.csproj.GenerateResource.cache
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.AssemblyInfoInputs.cache
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.AssemblyInfo.cs
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.csproj.CoreCompileInputs.cache
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\bin\Debug\net8.0-windows\Final_Project_Gambling.exe
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\bin\Debug\net8.0-windows\Final_Project_Gambling.deps.json
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\bin\Debug\net8.0-windows\Final_Project_Gambling.runtimeconfig.json
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\bin\Debug\net8.0-windows\Final_Project_Gambling.dll
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\bin\Debug\net8.0-windows\Final_Project_Gambling.pdb
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.dll
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\refint\Final_Project_Gambling.dll
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.pdb
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.genruntimeconfig.cache
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\ref\Final_Project_Gambling.dll
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.Properties.Resources.resources
+C:\Users\DSU Student\OneDrive - Dakota State University\School Stuff\2025 Fall\CSC 260 - Object Oriented Design\Final_Project_Gambling\obj\Debug\net8.0-windows\Final_Project_Gambling.Main_Form.resources
